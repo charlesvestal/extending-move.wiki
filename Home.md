@@ -1,6 +1,6 @@
 Welcome to the extending-move wiki!
 
-This is a collection of tricks and hacks to extend the functionality of your Ableton Device.
+This is a collection of tricks and hacks to extend the functionality of your Ableton Move Device.
 
 # IMPORTANT
 
