@@ -6,7 +6,7 @@ This is a collection of tricks and hacks to extend the functionality of your Abl
 
 This involves making modifications to the device that are outside of the intended use cases for the device.
 
-## YOUU CAN BRICK YOUR DEVICE
+## YOU CAN BRICK YOUR DEVICE
 
 We are not doing anything here that should have adverse affects, but we are poking around in a system that wasn't designed for regular users to poke around in. It IS possible to do something that makes your device inoperable and there is currently **NO WAY TO RESTORE BRICKED DEVICES**. If your device is bricked, you will need to contact Ableton Support, and these modifications certainly fall outside warranty.
 
