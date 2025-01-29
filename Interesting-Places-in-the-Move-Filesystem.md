@@ -1,5 +1,6 @@
 Here are some interesting places to poke around:
 
+# User Data
 `/data/UserData` is the home directory of the `ableton` user. This data appears to persist between reboots.
 
 It contains
@@ -25,3 +26,13 @@ Which mostly contain what you would expect:
 `Recordings` contains any audio Recordings you have made
 
 `Audio Effects` is blank 🤔 
+
+# Core Library
+
+The built-in library of presets and samples is found in /data/CoreLibrary/
+
+# /opt/move
+
+There are a number of binaries for Move's operation located in /opt/move including benchmark scripts and helper applications
+
+![CleanShot 2025-01-29 at 17 23 37@2x](https://github.com/user-attachments/assets/94f474c8-ce66-4232-abe1-dc8dd472f7a4)
