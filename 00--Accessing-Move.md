@@ -17,3 +17,10 @@ If your Move is running a beta build, it includes an `sftp-server` binary in `/l
 `#Subsystem      sftp    /usr/libexec/sftp-server`
 
 Restarting move, you will now have access to the device via SSH and can download and upload files via SFTP.
+
+
+***
+
+There are other things accessible in `/development`, including joining the Beta channel, enabling feature flags, viewing logs, manually updating firmware, some options for testing localization, and performance metrics.
+
+Logs are additionally accessible at `/advanced/logs`
