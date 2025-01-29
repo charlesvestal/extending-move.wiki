@@ -17,3 +17,5 @@ When adding an SSH Key, the prompt says
 Take that seriously.
 
 Otherwise, have fun!
+
+Ready to get started? Check the sidebar, and start with getting [access to your Move.](../Accessing-Move)
