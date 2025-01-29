@@ -1,1 +1,0 @@
-A list of hacks and techniques to extend the functionality of Ableton Move.
