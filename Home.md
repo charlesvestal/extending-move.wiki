@@ -16,6 +16,8 @@ When adding an SSH Key, the prompt says
 
 Take that seriously.
 
+If your Move gets stuck, you can hard reset it by holding the power button for approximately 8 seconds.
+
 Otherwise, have fun!
 
 Ready to get started? Check the sidebar, and start with getting [access to your Move.](../Accessing-Move)
