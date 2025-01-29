@@ -5,5 +5,4 @@
 
 `kilall Move; killall MoveLauncher; ./MoveMessageDisplay --message "Extend Move"`
 
-
-
+The Move application has of course, been killed. The easiest thing to do here is hard reset your device by holding the power button for 8 seconds.
