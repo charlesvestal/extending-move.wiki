@@ -319,3 +319,7 @@ An example .ablpreset file is below:
 When uploading a preset, it is delivered in a .ablpresetbundle file. This is just a .zip file with a different extension, that contains a  .ablpreset file and any associated samples (for a Drum Kit preset).
 
 ![CleanShot 2025-01-29 at 17 21 04@2x](https://github.com/user-attachments/assets/591868d9-4ca9-4367-bfe3-e98a8fcff91c)
+
+# Existing Presets
+
+You can, of course, edit any existing .json or .ablpreset file (including modifying Wavetable presets). Note that Move does not support all features of Wavetable, so you may end up with an unplayable patch!
