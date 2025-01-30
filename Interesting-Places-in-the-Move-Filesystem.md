@@ -25,7 +25,7 @@ Which mostly contain what you would expect:
 
 `Recordings` contains any audio Recordings you have made
 
-`Audio Effects` is blank 🤔 
+`Audio Effects` is empty 🤔 
 
 # Core Library
 
