@@ -4,19 +4,19 @@ This is a collection of tricks and hacks to extend the functionality of your Abl
 
 # IMPORTANT
 
-This involves making modifications to the device that are outside of the intended use cases for the device.
+This involves making modifications outside of the intended use cases for the device.
 
 ## YOU CAN BRICK YOUR DEVICE
 
-We are not doing anything here that should have adverse affects, but we are poking around in a system that wasn't designed for regular users to poke around in. It IS possible to do something that makes your device inoperable and there is currently **NO WAY TO RESTORE BRICKED DEVICES**. If your device is bricked, you will need to contact Ableton Support, and these modifications certainly fall outside warranty.
+The suggestions here should not have adverse effects, but we are poking around in a system that wasn't designed for regular users to poke around in. It IS possible to do something that makes your device inoperable and there is currently **NO WAY TO RESTORE BRICKED DEVICES**. If your device is bricked, you will need to contact Ableton Support, and these modifications certainly fall outside warranty.
 
 When adding an SSH Key, the prompt says 
 
-"Do this at your own risk. You are responsible for the data on the device and its security."
+> "Do this at your own risk. You are responsible for the data on the device and its security."
 
 Take that seriously.
 
-If your Move gets stuck, you can hard reset it by holding the power button for approximately 8 seconds.
+_NB: If your Move gets stuck, you can hard reset it by holding the power button for approximately 8 seconds._
 
 Otherwise, have fun!
 
