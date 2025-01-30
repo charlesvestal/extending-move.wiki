@@ -18,8 +18,8 @@ returns
 
 Once the files have been decrypted, you can extract them to find the CoreLibrary updates as well as a .ext4 file containing partitions related to the update:
 
-`vda1` is EFI information, containing alpine and boot efi images
-`vda2` is swap
-`vda3` is some version of the root filesystem, and a smaller partition, maybe just the updated files?
-`vdb` is the full root filesystem
+- `vda1` is EFI information, containing alpine and boot efi images
+- `vda2` is swap
+- `vda3` is some version of the root filesystem, and a smaller partition, maybe just the updated files?
+- `vdb` is the full root filesystem
 
