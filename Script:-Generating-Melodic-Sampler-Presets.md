@@ -1,3 +1,5 @@
+`TODO: make these into .ablpresetbundle files so you don't have to use scp/sftp`
+
 While you cannot create Melodic Sampler presets from Live, you can generate preset files and add the samples and preset files to the device.
 
 Below is a script to generate presets based on a folder of wav files. 
