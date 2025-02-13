@@ -12,7 +12,7 @@ Steps:
 
 # SFTP (Beta Firmware only)
 
-If your Move is running a beta build, it includes an `sftp-server` binary in `/lib/usrexec/`. To enable SFTP support, edit `/etc/sshd/sshd_config` and uncomment the following line by removing the leading #:
+If your Move is running a beta build, it includes an `sftp-server` binary in `/usr/libexec/`. To enable SFTP support, edit `/etc/sshd/sshd_config` and uncomment the following line by removing the leading #:
 
 `#Subsystem      sftp    /usr/libexec/sftp-server`
 
