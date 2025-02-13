@@ -10,11 +10,9 @@ Steps:
 2. Add the contents of your public key, (i.e. `id_rsa.pub`) to the submission form at http://move.local/development/ssh
 3. you can now log in via your choice of SSH client. On MacOS, in a new Terminal window you can log in with `ssh root@move.local` or `ssh ableton@move.local`
 
-# SFTP (Beta Firmware only)
+# SFTP
 
-If your Move is running a beta build, it includes an `sftp-server` binary in `/usr/libexec/`. To enable SFTP support, edit `/etc/sshd/sshd_config` and uncomment the following line by removing the leading #:
-
-`#Subsystem      sftp    /usr/libexec/sftp-server`
+Since firmware 1.3.0, SFTP is enabled by default. The `sftp-server` binary is located in `/usr/libexec/`.
 
 Restarting move, you will now have access to the device via SSH and can download and upload files via SFTP.
 
