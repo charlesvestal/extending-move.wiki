@@ -3,6 +3,6 @@
 
 `/opt/MoveMessageDisplay` will display a message on the Move's screen. To use, when logged in as the `ableton` user:
 
-`kilall Move; killall MoveLauncher; ./MoveMessageDisplay --message "Extend Move"`
+`killall Move; killall MoveLauncher; ./MoveMessageDisplay --message "Extend Move"`
 
 The Move application has of course, been killed. The easiest thing to do here is hard reset your device by holding the power button for 8 seconds.
