@@ -2,7 +2,7 @@
 ![ezgif-53f8e998d8166](https://github.com/user-attachments/assets/b7b8a7ce-67c6-4481-bbc1-bebad982f42b)
 
 
-The lights and colors of Move's pads are controlled via midi messages on the `Ableton Move Live Port`.
+The lights and colors of Move's pads are controlled via midi messages on either the Live or User port.
 
 Sending these midi notes on Channel 1 will light the appropriate pads:
 
@@ -101,3 +101,32 @@ done
 clear_grid
 echo "Done!"
 ```
+
+
+Here is a list of all elements and their corresponding Notes or CC values for addressing. Notes and knobs use velocity to set color, UI elements use it for brightness. 
+
+```
+Notes: 
+Sequencer 16 - 31
+Grid 68-99 (Bottom left to top right)
+Sequencer steps: 16-31
+Track selectors 40-43
+
+CCs:
+UI items below sequencer steps: 16-31
+Shift 49
+Menu 50
+Capture 52
+Down 54
+Up 55
+Undo 56
+Loop 58
+Copy 60
+Left 62
+Right 63
+Knob Indicators 71-78
+Play 85
+Rec 86
+Mute 88
+Record (audio) 118
+Delete 119```
