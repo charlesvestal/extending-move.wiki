@@ -16,7 +16,9 @@ This involves making modifications outside of the intended use cases for the dev
 
 ## YOU CAN BRICK YOUR DEVICE
 
-The suggestions here should not have adverse effects, but we are poking around in a system that wasn't designed for regular users to poke around in. It IS possible to do something that makes your device inoperable and there is currently **NO WAY TO RESTORE BRICKED DEVICES**. If your device is bricked, you will need to contact Ableton Support, and these modifications certainly fall outside warranty.
+The suggestions here should not have adverse effects, but we are poking around in a system that wasn't designed for regular users to poke around in. It IS possible to do something that makes your device inoperable and there is currently **NO WAY TO RESTORE BRICKED DEVICES**. If your device is bricked, you may need to contact Ableton Support, and these modifications certainly fall outside warranty.
+
+If issues do arise, the documented restore procedure is the fallback – you use this at your own risk. Information on this procedure can be found in Center Code under [Documentation](https://ableton.centercode.com/project/article/item.html?cap=ecd3942a1fe3405eb27a806608401a0b&arttypeid=%7Be70be312-f44a-418b-bb74-ed1030e3a49a%7D&artid=%7BC0A2D9E2-D52F-4DEB-8BEE-356B65C8942E%7D).
 
 When adding an SSH Key, the prompt says 
 
