@@ -30,5 +30,5 @@ _NB: If your Move gets stuck, you can hard reset it by holding the power button 
 
 Otherwise, have fun!
 
-Ready to get started? Check the sidebar, and start with getting [Accessing your Move](https://github.com/charlesvestal/extending-move/wiki/00--Accessing-Move).
+Ready to get started? Check the sidebar, and start with [accessing your Move](https://github.com/charlesvestal/extending-move/wiki/00--Accessing-Move).
 
