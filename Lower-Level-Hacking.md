@@ -1,0 +1,1 @@
+bobby has been investigating the move's SPI interface to capture midi events in an effort to add future shortcuts. Read more [here](https://github.com/bobbydigitales/move_spi)/
