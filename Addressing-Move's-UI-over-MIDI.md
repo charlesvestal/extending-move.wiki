@@ -39,12 +39,13 @@ Play 85
 Rec 86
 Mute 88
 Record (audio) 118
-Delete 119```
+Delete 119
+```
 
 
 Here is an example script addressing the pads:
 
-```
+```bash
 #!/bin/bash
 
 # MIDI device name
