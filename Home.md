@@ -10,6 +10,9 @@ Welcome to the extending-move wiki!
 
 This is a collection of tricks and hacks to extend the functionality of your Ableton Move Device.
 
+![CleanShot 2025-05-12 at 08 15 31@2x](https://github.com/user-attachments/assets/4fc0b5f2-a94f-4b4b-b27a-c9cd4c584844)
+
+
 # IMPORTANT
 
 This involves making modifications outside of the intended use cases for the device.
