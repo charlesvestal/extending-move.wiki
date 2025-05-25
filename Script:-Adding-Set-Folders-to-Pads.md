@@ -19,4 +19,6 @@ for uuid_dir in */ ; do
         SONG_COLOR=$((SONG_COLOR + 1))
     fi
 done
+
+dbus-send --system --type=method_call --dest=com.ableton.move --print-reply /com/ableton/move/browser com.ableton.move.Browser.refreshCache
 ```
