@@ -1,5 +1,7 @@
 An ableton move preset is the portable ablpreset format. This is a json file that includes specifications of all of the instrument presets behavior. The same format files exist for all built-in instruments, as visible in `/data/CoreLibrary/Track Presets`. These, however, have a .json extension, rather than .ablpreset. 
 
+Track Presets (i.e. Instruments + their associated effects settings) are found in `/data/UserData/UserLibrary/Track Presets` and are accessible via the move manager at http://move.local/files/Track%20Presets. Audio Effects can be found in `/data/UserData/UserLibrary/Audio Effects` and similarly can be accessed at httpL//move.local/files/Audio%20Effects, despite not being linked from the main Move Manager UI.  
+
 An example .ablpreset file is below:
 
 ```{
